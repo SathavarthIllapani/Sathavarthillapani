@@ -41,8 +41,6 @@
 </a>
 </p>
 
-> 💡 Heads-up: your LinkedIn badge had a raw space in the URL (`Sathavarth Illapani`), which breaks it. Swapped in a hyphenated slug below — confirm it matches your real public profile URL before publishing.
-
 <br/>
 
 ## 💻 Tech Stack
@@ -81,39 +79,67 @@
 <tr>
 <td width="50%" valign="top">
 
-**🏥 pharmshield-ddi**
-Drug-drug interaction detection pipeline — RDKit, Random Forest, SHAP explainability, RAG retrieval, Streamlit dashboard.
+**[🎣 PhishBench-AI](https://github.com/SathavarthIllapani/PhishBench-AI)**
+Leakage-aware, bias-aware benchmark that checks whether phishing detectors are being tested fairly, on 235K+ websites.
+
+<sub>Python · Scikit-learn · Logistic Regression · Random Forest</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**📋 QualitySphere**
-QMS web app — TanStack Start, React 19, Supabase, Tailwind CSS 4, deployed on Vercel.
+**[🏥 PharmShield AI](https://github.com/SathavarthIllapani/pharma-sheild-ai-architecture)**
+Drug-drug interaction risk analysis with severity prediction, explainability and evidence retrieval.
+
+<sub>Python · RDKit · SHAP · RAG · Streamlit</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**🧪 js-coverage-analyzer**
-JS dynamic-analysis tool inspired by Jalangi — Esprima-based AST instrumentation for branch coverage & mutation testing.
+**[📋 QualitySphere QMS](https://github.com/SathavarthIllapani/QualityManagementSystem)**
+AI-assisted quality management system designed for regulated industries such as pharma and medical devices.
+
+<sub>TanStack Start · React 19 · Supabase · Tailwind CSS 4</sub> · [Live demo](https://quality-management-system-alpha.vercel.app)
 
 </td>
 <td width="50%" valign="top">
 
-**🐳 Dynamo Benchmark Task**
-Data-science & reporting scenario submission (Visakhapatnam Port Container Telemetry) for the Dynamo benchmark suite.
+**[⚗️ Qubits Lab Calculator Suite](https://github.com/SathavarthIllapani/QUBITS-PRIVATE-LIMITED)**
+Real-time QC calculations for pharma labs, with document extraction, human review and trend analysis.
+
+<sub>TanStack Start · React 19 · TypeScript · Supabase</sub> · [Live demo](https://qubitsprivatelimited.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[🎙️ Voice RAG (Indic)](https://github.com/SathavarthIllapani/Voice-RAG-Model)**
+Voice-enabled multilingual RAG with hybrid retrieval and grounding guardrails.
+
+<sub>Python · Sarvam AI · Groq · MSMARCO-XI</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[🧪 JS Coverage Analyzer](https://github.com/SathavarthIllapani/JS-COVERAGE-ANALYZER)**
+Jalangi-inspired dynamic analysis tool with AST instrumentation for branch coverage and mutation testing.
+
+<sub>JavaScript · Node.js · Babel</sub>
 
 </td>
 </tr>
 </table>
+
+➕ Also: [Resume Filter](https://github.com/SathavarthIllapani/resumefilter), a candidate filtering dashboard built with React and TypeScript ([live](https://resumefilter-ten.vercel.app))
 
 <br/>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-<img height="165" src="https://github-readme-stats-eight-mu-13.vercel.app/api?username=SathavarthIllapani&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"hide_border=true&cache_seconds=1800"/>
+<img height="165" src="https://github-readme-stats-eight-mu-13.vercel.app/api?username=SathavarthIllapani&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&cache_seconds=1800"/>
 <img height="165" src="https://streak-stats.demolab.com/?user=SathavarthIllapani&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
 </p>
 
@@ -122,7 +148,7 @@ Data-science & reporting scenario submission (Visakhapatnam Port Container Telem
 </p>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SathavarthIllapani&theme=tokyo-night&hide_border=true"hide_border=true&cache_seconds=1800" width="100%" alt="activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SathavarthIllapani&theme=tokyo-night&hide_border=true&cache_seconds=1800" width="100%" alt="activity graph"/>
 </p>
 
 <p align="center">
